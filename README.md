@@ -48,7 +48,7 @@ This analysis helps identify the driving factors behind loan default. The insigh
 
 ## Project Files
 
-* `Credit EDA Python Project.ipynb` – Jupyter Notebook containing the full analysis and visualizations.
+* `Risky-borrower-signals.ipynb` – Jupyter Notebook containing the full analysis and visualizations.
 * `README.md` – Project documentation.
 
 
