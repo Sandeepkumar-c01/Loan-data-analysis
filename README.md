@@ -1,4 +1,4 @@
-# Loan Default Analysis using Exploratory Data Analysis (EDA)
+# Risky Borrower Signals Using Exploratory Data Analysis (EDA)
 
 ## Project Overview
 
